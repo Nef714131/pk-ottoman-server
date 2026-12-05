@@ -1,0 +1,195 @@
+[00:47:53] Created the file: "log_2026_05_15.txt".
+[00:47:53] Loading basic settings...
+[00:47:53] 
+Server Name:   Alternative_Pk_TR
+Discord ID:    
+Base Hunger:   0
+Start Hunger:  0
+Start Bank:    5000
+Start Money:   2000
+Start Troop:   4
+Base Health:   35
+Log Loc.:      ../Logs
+Whitelist:     False
+Idle Income:   0
+License Name:  
+HRPG:          False
+Autosave:      True
+Keep Inv.:     True
+[00:47:53] Version: 2.4.7
+[00:47:53] Admin log pass is: X6I6NUOXD5
+[00:47:53] 127.0.0.1
+[00:49:46] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:49:46] Got:  update_settings [] 80
+[00:49:51] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:49:56] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:50:01] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:50:06] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:50:11] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:50:16] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:50:21] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:50:26] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:50:31] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:50:36] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:50:41] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:50:46] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:50:48] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:50:51] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:50:51] Got:  load_admin ['3878067'] 80
+[00:50:51] Got:  load_admin ['3878067'] 80
+[00:50:52] Got:  load_gear ['3878067'] 80
+[00:51:28] Got:  save_inventory ['3878067', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0'] 80
+[00:51:28] Got:  save_agent ['3878067', '100', '0', '0', '198', '328', '361', '578', '1002', '-1', '-1', '-1', '0', '27209', '31845', '309'] 80
+[00:51:28] Got:  save_player ['3878067', '0', '27', '0', '56515', '24'] 80
+[00:54:22] Loading basic settings...
+[00:54:22] 
+Server Name:   Alternative_Pk_TR
+Discord ID:    
+Base Hunger:   0
+Start Hunger:  0
+Start Bank:    5000
+Start Money:   2000
+Start Troop:   4
+Base Health:   35
+Log Loc.:      ../Logs
+Whitelist:     False
+Idle Income:   0
+License Name:  
+HRPG:          False
+Autosave:      True
+Keep Inv.:     True
+[00:54:22] Version: 2.4.7
+[00:54:22] Admin log pass is: BS0TJA7TIA
+[00:54:22] 127.0.0.1
+[00:54:26] Got:  update_settings [] 80
+[00:55:49] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:55:54] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:56:00] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:56:05] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:56:10] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:56:15] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:56:20] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:56:25] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:56:30] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:56:35] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:56:40] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:56:45] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:56:50] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:56:55] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:57:00] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:57:05] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:57:10] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:57:15] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:57:20] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:57:25] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:57:27] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:57:30] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[00:57:30] Got:  load_admin ['3878067'] 80
+[00:57:30] Got:  load_admin ['3878067'] 80
+[00:57:32] Got:  load_gear ['3878067'] 80
+[00:57:54] Got:  save_player ['3878067', '0', '27', '0', '56515', '24'] 80
+[00:57:54] Got:  save_inventory ['3878067', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0'] 80
+[00:57:54] Got:  save_agent ['3878067', '100', '0', '0', '198', '328', '361', '578', '1002', '-1', '-1', '-1', '0', '29454', '32922', '358'] 80
+[01:00:07] Loading basic settings...
+[01:00:07] 
+Server Name:   Alternative_Pk_TR
+Discord ID:    
+Base Hunger:   0
+Start Hunger:  0
+Start Bank:    5000
+Start Money:   2000
+Start Troop:   4
+Base Health:   35
+Log Loc.:      ../Logs
+Whitelist:     False
+Idle Income:   0
+License Name:  
+HRPG:          False
+Autosave:      True
+Keep Inv.:     True
+[01:00:07] Version: 2.4.7
+[01:00:07] Admin log pass is: 2YY2MP5XXA
+[01:00:07] 127.0.0.1
+[01:00:51] Got:  update_settings [] 80
+[01:02:11] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:02:16] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:02:21] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:02:26] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:02:31] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:02:36] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:02:41] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:02:46] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:02:51] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:02:57] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:03:02] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:03:07] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:03:12] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:03:16] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:03:16] Got:  load_admin ['3878067'] 80
+[01:03:16] Got:  load_admin ['3878067'] 80
+[01:03:19] Got:  load_gear ['3878067'] 80
+[01:04:12] Got:  save_player ['3878067', '0', '27', '0', '56515', '25'] 80
+[01:04:12] Got:  save_inventory ['3878067', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0'] 80
+[01:04:12] Got:  save_agent ['3878067', '100', '0', '0', '198', '328', '361', '578', '1002', '-1', '-1', '997', '78', '19911', '52484', '34'] 80
+[01:12:14] Loading basic settings...
+[01:12:14] 
+Server Name:   Alternative_Pk_TR
+Discord ID:    
+Base Hunger:   0
+Start Hunger:  0
+Start Bank:    5000
+Start Money:   2000
+Start Troop:   4
+Base Health:   35
+Log Loc.:      ../Logs
+Whitelist:     False
+Idle Income:   0
+License Name:  
+HRPG:          False
+Autosave:      True
+Keep Inv.:     True
+[01:12:14] Version: 2.4.7
+[01:12:15] Admin log pass is: BC1M9W41X3
+[01:12:15] 127.0.0.1
+[01:17:10] Got:  update_settings [] 80
+[01:37:57] Loading basic settings...
+[01:37:57] 
+Server Name:   Alternative_Pk_TR
+Discord ID:    
+Base Hunger:   0
+Start Hunger:  0
+Start Bank:    5000
+Start Money:   2000
+Start Troop:   4
+Base Health:   35
+Log Loc.:      ../Logs
+Whitelist:     False
+Idle Income:   0
+License Name:  
+HRPG:          False
+Autosave:      True
+Keep Inv.:     True
+[01:37:57] Version: 2.4.7
+[01:37:58] Admin log pass is: CVWB68W52J
+[01:37:58] 127.0.0.1
+[01:38:28] Got:  update_settings [] 80
+[01:38:28] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:38:33] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:38:38] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:38:43] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:38:48] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:38:53] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:38:58] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:39:03] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:39:08] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:39:13] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:39:18] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:39:23] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:39:28] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:39:28] Got:  load_player ['3878067', 'Iryna', '1'] 80
+[01:39:28] Got:  load_admin ['3878067'] 80
+[01:39:28] Got:  load_admin ['3878067'] 80
+[01:51:50] Got:  load_gear ['3878067'] 80
+[01:52:24] Got:  save_inventory ['3878067', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0'] 80
+[01:52:24] Got:  save_player ['3878067', '0', '27', '0', '56515', '36'] 80
+[01:52:24] Got:  save_agent ['3878067', '100', '0', '0', '198', '328', '361', '578', '1002', '-1', '-1', '997', '100', '41888', '29448', '576'] 80

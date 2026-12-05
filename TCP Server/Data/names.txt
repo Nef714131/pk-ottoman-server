@@ -1,0 +1,9 @@
+Force Usernames : 0
+Kick Unmatched : 0
+Exclude Admins : 0
+3214304 : Sart
+3878067 : Iryna
+3266458 : thomas_aquinas
+5631907 : Belisarius
+6868634 : Herakles_Svang
+6779790 : Impera_Svang

@@ -1,0 +1,184 @@
+183
+qstr_save save
+qstr_update_settings update_settings
+qstr_http://127.0.0.1/upd http://127.0.0.1/update_settings
+qstr_WSE2 WSE2
+qstr_/debug /debug
+qstr_/hit /hit
+qstr_Hitler_tekrardan_akt Hitler_tekrardan_aktif!
+qstr_Hitler_kapatildi. Hitler_kapatildi.
+qstr_/t_ /t_
+qstr_[{s0}]_{s1} [{s0}]_{s1}
+qstr_/nlr /nlr
+qstr_NLR_Acildi! NLR_Acildi!
+qstr_NLR_Kapandi. NLR_Kapandi.
+qstr_/save /save
+qstr_Saving... Saving...
+qstr_/clear_ /clear_
+qstr_http://127.0.0.1/mes http://127.0.0.1/message_sent<{reg10}<{reg11}<{reg12}<{s0}<{reg13}
+qstr_Hesabiniz_bos. Hesabiniz_bos.
+qstr_Hesabinizdan_{reg0}_ Hesabinizdan_{reg0}_dinar_cekildi._Hesabiniz:_{reg1}_dinar.
+qstr_Hesabiniza_aktaracak Hesabiniza_aktaracak_paraniz_kalmadi.
+qstr_Hesabiniza_{reg0}_di Hesabiniza_{reg0}_dinar_aktarildi._Hesabiniz:_{reg1}_dinar.
+qstr_http://127.0.0.1/rea http://127.0.0.1/read_letter<{reg0}<{reg1}
+qstr_read_letter_request_ read_letter_request_failed.
+qstr_http://127.0.0.1/loa http://127.0.0.1/load_chest<{reg0}<{reg1}<0<{reg2}
+qstr_http://127.0.0.1/load http://127.0.0.1/load_chest<{reg1}<{reg2}<{reg3}<{reg4}
+qstr_pw_item_chest_a pw_item_chest_a
+qstr_pw_item_chest_b pw_item_chest_b
+qstr_pw_cart_a pw_cart_a
+qstr_pw_cart_b pw_cart_b
+qstr_pw_wheelbarrow pw_wheelbarrow
+qstr_pw_hand_cart pw_hand_cart
+qstr_pw_back_basket pw_back_basket
+qstr_pw_back_box pw_back_box
+qstr_pw_horse_pack pw_horse_pack
+qstr_cm_civ_cart cm_civ_cart
+qstr_cm_war_cart cm_war_cart
+qstr_Chest__{s0}_{reg2}__ Chest_({s0},_{reg2})_loaded_with_{reg3}_items_inside.
+qstr_load_chest_request_f load_chest_request_failed.
+qstr_{reg0}<{reg1}<{reg2} {reg0}<{reg1}<{reg2}
+qstr_{s0}<{reg3} {s0}<{reg3}
+qstr_http://127.0.0.1/sav http://127.0.0.1/save_chest<{s0}
+qstr_save_chest_request_f save_chest_request_failed.
+qstr_load_faction_request load_faction_request_failed.
+qstr_http://127.0.0.1/load_ http://127.0.0.1/load_player<{reg0}<{s0}<{reg1}
+qstr_{reg0} {reg0}
+qstr_http://127.0.0.1/load_a http://127.0.0.1/load_admin<{reg1}
+qstr_load_player_request_ load_player_request_failed.
+qstr_http://127.0.0.1/load_ad http://127.0.0.1/load_admin<{reg0}
+qstr_load_admin_request_f load_admin_request_failed.
+qstr_http://127.0.0.1/save http://127.0.0.1/save_player<{reg0}<{reg1}<{reg2}<{reg3}<{reg4}<{reg5}
+qstr_http://127.0.0.1/save_ http://127.0.0.1/save_inventory<{reg0}<{reg1}<{reg2}<{reg3}<{reg4}<{reg5}<{reg6}<{reg7}<{reg8}<{reg9}<{reg10}<{reg11}<{reg12}
+qstr_Saved_player. Saved_player.
+qstr_save_player_request_ save_player_request_failed.
+qstr_Saved_inventory. Saved_inventory.
+qstr_save_inventory_reque save_inventory_request_failed.
+qstr_http://127.0.0.1/load_g http://127.0.0.1/load_gear<{reg0}
+qstr_http://127.0.0.1/spe http://127.0.0.1/special_string<{reg0}<welcome<0
+qstr_load_gear_request_fa load_gear_request_failed.
+qstr_http://127.0.0.1/save_a http://127.0.0.1/save_agent<{reg0}<{reg1}<{reg2}<{reg3}<{reg4}<{reg5}<{reg6}<{reg7}<{reg8}<{reg9}<{reg10}<{reg11}<{reg12}<{reg13}<{reg14}<{reg15}
+qstr_http://127.0.0.1/save_e http://127.0.0.1/save_equipment<{reg0}<{reg1}<{reg2}<{reg3}<{reg4}<{reg5}<{reg6}<{reg7}<{reg8}
+qstr_http://127.0.0.1/str http://127.0.0.1/strip_agent<{reg0}
+qstr_Saved_gear. Saved_gear.
+qstr_save_gear_request_fa save_gear_request_failed.
+qstr_Saving_server... Saving_server...
+qstr_{reg1} {reg1}
+qstr_http://127.0.0.1/spec http://127.0.0.1/special_string<{reg1}<{s1}<{reg2}
+qstr_special_string_reque special_string_request_failed.
+qstr_{s0} {s0}
+qstr_Your_registered_name Your_registered_name_is:_{s1}
+qstr_Cok_Aciktin! Cok_Aciktin!
+qstr_http://127.0.0.1/pin http://127.0.0.1/ping_tcp
+qstr_ping_tcp_request_fai ping_tcp_request_failed.
+qstr_update_settings_requ update_settings_request_failed.
+qstr_{reg2} {reg2}
+qstr_No_training_center_n No_training_center_nearby.
+qstr_Army_relation_to_com Army_relation_to_commoners_is_set_to_passive.
+qstr_Army_relation_to_comm Army_relation_to_commoners_is_set_to_aggressive.
+qstr_http://127.0.0.1/set http://127.0.0.1/set_equipment<{reg2}<{s0}<{reg3}<{reg4}<{reg5}<{reg6}<{reg7}<{reg8}<{reg9}<{reg10}
+qstr_Atın_bağı_çözü Atın_bağı_çözüldü.
+qstr_At_bağlandı. At_bağlandı.
+qstr_Bu_at_başkasına_ai Bu_at_başkasına_ait.
+qstr_[{s1}]_whispers_[{s2 [{s1}]_whispers_[{s2}]_{s0}
+qstr_[{s2}]_whispers:_{s1 [{s2}]_whispers:_{s1}
+qstr_[{s2}]_whispers_[{s3 [{s2}]_whispers_[{s3}]_{s1}
+qstr__>_[{s3}] ->_[{s3}]
+qstr_message_sent_request message_sent_request_failed.
+qstr_Applied_your_equipme Applied_your_equipment_to_the_troop_{s0}._Cost_of_recruiting:_{reg0}_dinars_each.
+qstr_set_equipment_reques set_equipment_request_failed.
+qstr_Bu_kapi_sana_ait. Bu_kapi_sana_ait.
+qstr_Bu_kapinin_anahtarin Bu_kapinin_anahtarina_sahip_degilsin.
+qstr_Kilit_ID:__{reg0}_. Kilit_ID:_({reg0}).
+qstr_check_door_key_reque check_door_key_request_failed.
+qstr_Kapi_ID:__{reg0}_. Kapi_ID:_({reg0}).
+qstr_ban_request_failed. ban_request_failed.
+qstr_^ ^
+qstr_INVALID_TOKEN INVALID_TOKEN
+qstr___ __
+qstr_fist fist
+qstr_{s0}^Ironflesh:_{reg {s0}^Ironflesh:_{reg10}
+qstr_{s0}^Power_strike:_{ {s0}^Power_strike:_{reg10}
+qstr_{s0}^Power_draw:_{re {s0}^Power_draw:_{reg10}
+qstr_{s0}^Power_throw:_{r {s0}^Power_throw:_{reg10}
+qstr_{s0}^Shield:_{reg10} {s0}^Shield:_{reg10}
+qstr_{s0}^Athletics:_{reg {s0}^Athletics:_{reg10}
+qstr_{s0}^Riding:_{reg10} {s0}^Riding:_{reg10}
+qstr_{s0}^Horse_archery:_ {s0}^Horse_archery:_{reg10}
+qstr_{s0}^Engineer:_{reg1 {s0}^Engineer:_{reg10}
+qstr_{s0}^Wound_treatment {s0}^Wound_treatment:_{reg10}
+qstr_{s0}^Labouring:_{reg {s0}^Labouring:_{reg10}
+qstr_{s0}^Looting:_{reg10 {s0}^Looting:_{reg10}
+qstr_{s0}^Sailing:_{reg10 {s0}^Sailing:_{reg10}
+qstr_{s0}^Tailoring:_{reg {s0}^Tailoring:_{reg10}
+qstr_{s0}^Herding:_{reg10 {s0}^Herding:_{reg10}
+qstr_{s0}^Musician:_{reg1 {s0}^Musician:_{reg10}
+qstr_http://127.0.0.1/che http://127.0.0.1/check_door_key_tp<{reg0}<{reg1}<{reg2}<{reg3}<{reg4}<{reg5}<{reg6}
+qstr_http://127.0.0.1/chec http://127.0.0.1/check_door_key<{reg0}<{reg1}<{reg2}
+qstr_http://127.0.0.1/ban http://127.0.0.1/ban_player<{reg0}<0<1
+qstr_http://127.0.0.1/ban_ http://127.0.0.1/ban_player<{reg0}<1<1
+qstr_[E]_Could_not_get_on [E]_Could_not_get_one_or_more_skybox_prop_instances!
+qstr_^__Initializing_scri ^-_Initializing_scripts...
+qstr_^__Connecting_to_scr ^-_Connecting_to_script_server.
+qstr_http://127.0.0.2/cle http://127.0.0.2/clear<currentlist
+qstr_http://127.0.0.2/add http://127.0.0.2/add<currentlist<{s0}
+qstr_Loading... Loading...
+qstr_http://127.0.0.2/rem http://127.0.0.2/remove<currentlist<{s0}
+qstr_Dogrulanmadan_agresi Dogrulanmadan_agresif_yapamazsiniz.
+qstr_Dogrulanmamis_oyuncu Dogrulanmamis_oyunculara_agresif_yapamazsiniz.
+qstr_pkf_127 pk_factions.txt
+qstr_pkf_128 f2name
+qstr_pkf_129 f2banner
+qstr_pkf_130 f2claim
+qstr_pkf_131 f3name
+qstr_pkf_132 f3banner
+qstr_pkf_133 f3claim
+qstr_pkf_134 f4name
+qstr_pkf_135 f4banner
+qstr_pkf_136 f4claim
+qstr_pkf_137 f5name
+qstr_pkf_138 f5banner
+qstr_pkf_139 f5claim
+qstr_pkf_140 f6name
+qstr_pkf_141 f6banner
+qstr_pkf_142 f6claim
+qstr_pkf_143 f7name
+qstr_pkf_144 f7banner
+qstr_pkf_145 f7claim
+qstr_pkf_146 f8name
+qstr_pkf_147 f8banner
+qstr_pkf_148 f8claim
+qstr_pkf_149 f9name
+qstr_pkf_150 f9banner
+qstr_pkf_151 f9claim
+qstr_pkf_152 pk_player_factions.txt
+qstr_pkf_153 {reg0}
+qstr_pkv_154 http://52.29.17.104:7801/pv<{reg0}<{reg1}<{reg2}<{reg3}
+qstr_pkr_155 /bolge
+qstr_pkr_156 /ele gecir
+qstr_pkr_157 /onay
+qstr_pkr_158 /iptal
+qstr_pkr_159 Bolge disindasin. Bir kalenin yanina git.
+qstr_pkr_160 BOLGE: {s1} | Sahibi: {s2} | Uzaklik: {reg0} m
+qstr_pkr_161 ELE GECIRME BASLADI: {s0} -> {s1} | 3 dakika dayanmali!
+qstr_pkr_162 Onaylamak icin 30 sn icinde /onay yaz. Iptal: /iptal
+qstr_pkr_163 Ele gecirme IPTAL edildi ({s1}).
+qstr_pkr_164 Yetersiz dinar! Gerekli: 5000 dinar.
+qstr_pkr_165 Fraksiyonunda en az 3 uye online olmali.
+qstr_pkr_166 Bolgede en az 2 fraksiyon uyesi olmali.
+qstr_pkr_167 Bolgede dusman var - once temizle!
+qstr_pkr_168 Bu bolge zaten fraksiyonunun kontrolunde.
+qstr_pkr_169 Bolgeye cok uzaksin - kaleye yaklas.
+qstr_pkr_170 BOLGE ELE GECIRILDI! {s1} artik {s2} kontrolunde.
+qstr_pkr_171 Onay suresi doldu - tekrar /ele gecir yaz.
+qstr_pkr_172 Bolgeden ayrildin - ele gecirme iptal edildi.
+qstr_pkr_173 2 dakika kaldi!
+qstr_pkr_174 Gelir: 500 dinar/dk (kale sandigina eklenir).
+qstr_pkr_175 1 dakika kaldi!
+qstr_pkr_176 Onay istegi iptal edildi.
+qstr_pkr_177 Bolgeden ciktin - istek iptal edildi.
+qstr_pkr_178 Bolgede dusman goruldu - ele gecirme iptal!
+qstr_pkr_179 Bekleyen bir istek yok.
+qstr_pkr_180 Iptal edilecek bir sey yok.
+qstr_pkr_181 Fraksiyonun yok - once bir fraksiyona katil.
+qstr_pkr_182 Zaten devam eden bir ele gecirme / onay istegin var.

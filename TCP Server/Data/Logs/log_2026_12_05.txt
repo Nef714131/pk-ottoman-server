@@ -1,0 +1,22 @@
+[23:13:03] Created the file: "log_2026_12_05.txt".
+[23:13:03] Loading basic settings...
+[23:13:03] 
+Server Name:   Alternative_Pk_TR
+Discord ID:    
+Base Hunger:   0
+Start Hunger:  0
+Start Bank:    5000
+Start Money:   2000
+Start Troop:   4
+Base Health:   35
+Log Loc.:      ../Logs
+Whitelist:     False
+Idle Income:   0
+License Name:  
+HRPG:          False
+Autosave:      True
+Keep Inv.:     True
+[23:13:03] Version: 2.4.7
+[23:13:03] Admin log pass is: 7Y4Z76F27L
+[23:13:03] 127.0.0.1
+[23:13:19] Got:  update_settings [] 80

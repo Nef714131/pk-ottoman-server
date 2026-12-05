@@ -1,0 +1,496 @@
+[12:05:51] Created the file: "log_2026_08_02.txt".
+[12:05:51] Loading basic settings...
+[12:05:51] 
+Server Name:   Alternative_Pk_TR
+Discord ID:    
+Base Hunger:   0
+Start Hunger:  0
+Start Bank:    5000
+Start Money:   2000
+Start Troop:   4
+Base Health:   35
+Log Loc.:      ../Logs
+Whitelist:     False
+Idle Income:   0
+License Name:  
+HRPG:          False
+Autosave:      True
+Keep Inv.:     True
+[12:05:51] Version: 2.4.7
+[12:05:52] Admin log pass is: NQ4Z87GRW8
+[12:05:52] 127.0.0.1
+[12:06:49] Got:  update_settings [] 80
+[12:08:06] Got:  update_settings [] 80
+[12:08:43] Got:  sts ['13'] 80
+[12:08:43] Sent: 13
+[12:11:43] Got:  sts ['13'] 80
+[12:11:43] Sent: Failed to register hunger
+[12:21:24] Loading basic settings...
+[12:21:24] 
+Server Name:   Alternative_Pk_TR
+Discord ID:    
+Base Hunger:   0
+Start Hunger:  0
+Start Bank:    5000
+Start Money:   2000
+Start Troop:   4
+Base Health:   35
+Log Loc.:      ../Logs
+Whitelist:     False
+Idle Income:   0
+License Name:  
+HRPG:          False
+Autosave:      True
+Keep Inv.:     True
+[12:21:24] Version: 2.4.7
+[12:21:24] Admin log pass is: 9C4VSA82BS
+[12:21:24] 127.0.0.1
+[12:22:16] Got:  update_settings [] 80
+[12:24:24] Got:  sts ['13'] 80
+[12:24:24] Sent: 13
+[12:27:24] Got:  sts ['13'] 80
+[12:27:24] Sent: 13
+[12:27:49] Got:  update_settings [] 80
+[12:30:24] Got:  sts ['13'] 80
+[12:30:24] Sent: 13
+[12:33:24] Got:  sts ['13'] 80
+[12:33:24] Sent: Failed to register hunger
+[12:36:24] Got:  sts ['13'] 80
+[12:36:24] Sent: Failed to register hunger
+[12:38:47] Loading basic settings...
+[12:38:47] 
+Server Name:   Alternative_Pk_TR
+Discord ID:    
+Base Hunger:   0
+Start Hunger:  0
+Start Bank:    5000
+Start Money:   2000
+Start Troop:   4
+Base Health:   35
+Log Loc.:      ../Logs
+Whitelist:     False
+Idle Income:   0
+License Name:  
+HRPG:          False
+Autosave:      True
+Keep Inv.:     True
+[12:38:47] Version: 2.4.7
+[12:38:47] Admin log pass is: OFQAVE3DPX
+[12:38:47] 127.0.0.1
+[12:39:04] Got:  update_settings [] 80
+[12:41:46] Got:  sts ['13'] 80
+[12:41:46] Sent: 13
+[12:44:47] Got:  sts ['13'] 80
+[12:44:47] Sent: Failed to register hunger
+[12:45:27] Loading basic settings...
+[12:45:27] 
+Server Name:   Alternative_Pk_TR
+Discord ID:    
+Base Hunger:   0
+Start Hunger:  0
+Start Bank:    5000
+Start Money:   2000
+Start Troop:   4
+Base Health:   35
+Log Loc.:      ../Logs
+Whitelist:     False
+Idle Income:   0
+License Name:  
+HRPG:          False
+Autosave:      True
+Keep Inv.:     True
+[12:45:27] Version: 2.4.7
+[12:45:27] Admin log pass is: MD7WXEIYFE
+[12:45:27] 127.0.0.1
+[12:45:27] Loading basic settings...
+[12:45:27] 
+Server Name:   Alternative_Pk_TR
+Discord ID:    
+Base Hunger:   0
+Start Hunger:  0
+Start Bank:    5000
+Start Money:   2000
+Start Troop:   4
+Base Health:   35
+Log Loc.:      ../Logs
+Whitelist:     False
+Idle Income:   0
+License Name:  
+HRPG:          False
+Autosave:      True
+Keep Inv.:     True
+[12:45:27] Version: 2.4.7
+[12:45:27] Admin log pass is: Z7ES55G6PV
+[12:45:27] 127.0.0.1
+[12:45:46] Got:  update_settings [] 80
+[12:48:34] Got:  sts ['13'] 80
+[12:48:34] Sent: 13
+[12:49:51] Got:  update_settings [] 80
+[12:51:34] Got:  sts ['13'] 80
+[12:51:34] Sent: 13
+[12:53:05] Got:  update_settings [] 80
+[12:54:34] Got:  sts ['13'] 80
+[12:54:34] Sent: 13
+[12:57:34] Got:  sts ['13'] 80
+[12:57:35] Sent: Failed to register hunger
+[12:57:44] Got:  update_settings [] 80
+[13:00:35] Got:  sts ['13'] 80
+[13:00:35] Sent: 13
+[13:01:18] Got:  update_settings [] 80
+[13:03:35] Got:  sts ['13'] 80
+[13:03:35] Sent: 13
+[13:24:38] Loading basic settings...
+[13:24:38] 
+Server Name:   Alternative_Pk_TR
+Discord ID:    
+Base Hunger:   0
+Start Hunger:  0
+Start Bank:    5000
+Start Money:   2000
+Start Troop:   4
+Base Health:   35
+Log Loc.:      ../Logs
+Whitelist:     False
+Idle Income:   0
+License Name:  
+HRPG:          False
+Autosave:      True
+Keep Inv.:     True
+[13:24:38] Version: 2.4.7
+[13:24:38] Admin log pass is: I3537GZXJ2
+[13:24:38] 127.0.0.1
+[13:25:14] Loading basic settings...
+[13:25:14] 
+Server Name:   Alternative_Pk_TR
+Discord ID:    
+Base Hunger:   0
+Start Hunger:  0
+Start Bank:    5000
+Start Money:   2000
+Start Troop:   4
+Base Health:   35
+Log Loc.:      ../Logs
+Whitelist:     False
+Idle Income:   0
+License Name:  
+HRPG:          False
+Autosave:      True
+Keep Inv.:     True
+[13:25:14] Version: 2.4.7
+[13:25:15] Admin log pass is: XZ87NS29FE
+[13:25:15] 127.0.0.1
+[13:26:54] Got:  update_settings [] 80
+[13:28:14] Got:  sts ['13'] 80
+[13:28:14] Sent: 13
+[13:35:46] Loading basic settings...
+[13:35:46] 
+Server Name:   Alternative_Pk_TR
+Discord ID:    
+Base Hunger:   0
+Start Hunger:  0
+Start Bank:    5000
+Start Money:   2000
+Start Troop:   4
+Base Health:   35
+Log Loc.:      ../Logs
+Whitelist:     False
+Idle Income:   0
+License Name:  
+HRPG:          False
+Autosave:      True
+Keep Inv.:     True
+[13:35:46] Version: 2.4.7
+[13:35:46] Admin log pass is: FZXZIIFSJG
+[13:35:46] 127.0.0.1
+[13:36:07] Got:  update_settings [] 80
+[13:38:46] Got:  sts ['13'] 80
+[13:38:46] Sent: 13
+[13:41:47] Got:  sts ['13'] 80
+[13:41:47] Sent: Failed to register hunger
+[13:47:31] Loading basic settings...
+[13:47:31] 
+Server Name:   Alternative_Pk_TR
+Discord ID:    
+Base Hunger:   0
+Start Hunger:  0
+Start Bank:    5000
+Start Money:   2000
+Start Troop:   4
+Base Health:   35
+Log Loc.:      ../Logs
+Whitelist:     False
+Idle Income:   0
+License Name:  
+HRPG:          False
+Autosave:      True
+Keep Inv.:     True
+[13:47:31] Version: 2.4.7
+[13:47:31] Admin log pass is: VLBF6JTT4R
+[13:47:31] 127.0.0.1
+[13:47:45] Got:  update_settings [] 80
+[13:48:30] Got:  load_player ['5631907', 'Belisarius', '0'] 80
+[13:48:35] Got:  load_player ['5631907', 'Belisarius', '0'] 80
+[13:48:38] Got:  load_player ['5631907', 'Belisarius', '0'] 80
+[13:48:45] Got:  load_gear ['5631907'] 80
+[13:48:58] Got:  message_sent ['7', '0', '5631907', 'sa', '4288217241'] 80
+[13:48:58] Got:  message_sent ['7', '0', '5631907', 'sa', '4288217241'] 80
+[13:48:59] Got:  message_sent ['7', '0', '5631907', 'sa', '4288217241'] 80
+[13:48:59] Got:  message_sent ['7', '0', '5631907', 'sa', '4288217241'] 80
+[13:50:31] Got:  sts ['13'] 80
+[13:50:31] Sent: 13
+[13:50:33] Got:  save_player ['5631907', '0', '4', '2000', '5000', '2'] 80
+[13:50:33] Got:  save_inventory ['5631907', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0'] 80
+[13:50:33] Got:  save_agent ['5631907', '100', '0', '0', '142', '316', '0', '-1', '-1', '-1', '-1', '-1', '0', '28416', '15300', '533'] 80
+[13:51:01] Got:  load_player ['6868634', 'Herakles_Svang', '0'] 80
+[13:51:06] Got:  load_player ['6868634', 'Herakles_Svang', '0'] 80
+[13:51:11] Got:  load_player ['6868634', 'Herakles_Svang', '0'] 80
+[13:51:16] Got:  load_player ['6868634', 'Herakles_Svang', '0'] 80
+[13:51:21] Got:  load_player ['6868634', 'Herakles_Svang', '0'] 80
+[13:51:26] Got:  load_player ['6868634', 'Herakles_Svang', '0'] 80
+[13:51:31] Got:  load_player ['6868634', 'Herakles_Svang', '0'] 80
+[13:51:36] Got:  load_player ['6868634', 'Herakles_Svang', '0'] 80
+[13:51:41] Got:  load_player ['6868634', 'Herakles_Svang', '0'] 80
+[13:51:46] Got:  load_player ['6868634', 'Herakles_Svang', '0'] 80
+[13:51:51] Got:  load_player ['6868634', 'Herakles_Svang', '0'] 80
+[13:51:56] Got:  load_player ['6868634', 'Herakles_Svang', '0'] 80
+[13:53:31] Got:  sts ['13'] 80
+[13:53:31] Sent: 13
+[13:56:31] Got:  sts ['13'] 80
+[13:56:31] Sent: Failed to register hunger
+[13:59:31] Got:  sts ['13'] 80
+[13:59:31] Sent: Failed to register hunger
+[14:07:24] Loading basic settings...
+[14:07:24] 
+Server Name:   Alternative_Pk_TR
+Discord ID:    
+Base Hunger:   0
+Start Hunger:  0
+Start Bank:    5000
+Start Money:   2000
+Start Troop:   4
+Base Health:   35
+Log Loc.:      ../Logs
+Whitelist:     False
+Idle Income:   0
+License Name:  
+HRPG:          False
+Autosave:      True
+Keep Inv.:     True
+[14:07:24] Version: 2.4.7
+[14:07:24] Admin log pass is: EPBRSNT7UK
+[14:07:24] 127.0.0.1
+[14:08:00] Got:  update_settings [] 80
+[14:09:33] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[14:09:38] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[14:09:43] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[14:09:48] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[14:09:53] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[14:09:58] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[14:10:03] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[14:10:08] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[14:10:13] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[14:10:18] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[14:10:23] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[14:10:27] Got:  sts ['13'] 80
+[14:10:27] Sent: 13
+[14:10:28] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[14:10:33] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[14:10:38] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[14:10:43] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[14:10:47] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[14:10:47] Got:  load_admin ['6868634'] 80
+[14:10:47] !! Kayitsiz admin girisi. Unique_ID: 6868634
+[14:10:47] Got:  load_admin ['6868634'] 80
+[14:10:47] !! Kayitsiz admin girisi. Unique_ID: 6868634
+[14:11:03] Got:  load_gear ['6868634'] 80
+[14:12:15] Got:  check_door_key ['6868634', '2953', '0'] 80
+[14:12:17] Got:  check_door_key ['6868634', '2953', '0'] 80
+[14:13:03] Got:  load_player ['6779790', 'Impera_Svang', '0'] 80
+[14:13:08] Got:  load_player ['6779790', 'Impera_Svang', '0'] 80
+[14:13:25] Got:  load_gear ['6779790'] 80
+[14:13:27] Got:  sts ['13'] 80
+[14:13:27] Sent: 13
+[14:13:50] Got:  check_door_key ['6868634', '3277', '0'] 80
+[14:13:55] Got:  save_inventory ['6779790', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0'] 80
+[14:13:55] Got:  save_agent ['6779790', '94', '0', '0', '142', '316', '0', '-1', '-1', '-1', '-1', '520', '100', '49575', '28371', '492'] 80
+[14:13:55] Got:  save_player ['6779790', '0', '4', '1093', '5000', '1'] 80
+[14:14:18] Got:  load_player ['6779790', 'Impera_Svang', '1'] 80
+[14:14:23] Got:  load_player ['6779790', 'Impera_Svang', '1'] 80
+[14:14:23] Got:  load_player ['6779790', 'Impera_Svang', '1'] 80
+[14:14:24] Got:  load_admin ['6779790'] 80
+[14:14:24] !! Kayitsiz admin girisi. Unique_ID: 6779790
+[14:14:24] Got:  load_admin ['6779790'] 80
+[14:14:24] !! Kayitsiz admin girisi. Unique_ID: 6779790
+[14:15:07] Got:  load_gear ['6779790'] 80
+[14:15:21] Got:  save_inventory ['6868634', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0'] 80
+[14:15:21] Got:  save_player ['6868634', '0', '4', '2000', '5000', '4'] 80
+[14:15:21] Got:  save_agent ['6868634', '94', '0', '0', '142', '316', '0', '-1', '-1', '-1', '-1', '-1', '0', '47994', '29605', '546'] 80
+[14:15:21] Got:  save_player ['6779790', '0', '4', '1093', '5000', '2'] 80
+[14:15:21] Got:  save_inventory ['6779790', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0'] 80
+[14:15:21] Got:  save_agent ['6779790', '93', '0', '0', '142', '316', '0', '-1', '-1', '-1', '-1', '520', '100', '48429', '29424', '527'] 80
+[14:16:27] Got:  sts ['13'] 80
+[14:16:27] Sent: 13
+[14:19:27] Got:  sts ['13'] 80
+[14:19:27] Sent: 13
+[14:19:47] Got:  check_door_key ['6779790', '2989', '1'] 80
+[14:19:49] Got:  check_door_key ['6779790', '2987', '0'] 80
+[14:22:27] Got:  sts ['13'] 80
+[14:22:27] Sent: 13
+[14:25:27] Got:  sts ['13'] 80
+[14:25:27] Sent: 13
+[14:28:27] Got:  sts ['13'] 80
+[14:28:27] Sent: 13
+[14:30:21] Got:  save_agent ['6868634', '24', '0', '0', '142', '316', '0', '-1', '-1', '-1', '-1', '-1', '0', '43745', '38349', '911'] 80
+[14:30:21] Got:  save_inventory ['6868634', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0'] 80
+[14:30:21] Got:  save_player ['6868634', '0', '4', '1800', '5000', '19'] 80
+[14:30:22] Got:  save_agent ['6779790', '60', '0', '0', '142', '316', '0', '589', '-1', '-1', '-1', '520', '100', '43784', '38706', '825'] 80
+[14:30:22] Got:  save_inventory ['6779790', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0'] 80
+[14:30:22] Got:  save_player ['6779790', '4', '5', '292', '5000', '17'] 80
+[14:31:27] Got:  sts ['13'] 80
+[14:31:27] Sent: 13
+[14:34:27] Got:  sts ['13'] 80
+[14:34:27] Sent: 13
+[14:37:27] Got:  sts ['13'] 80
+[14:37:27] Sent: 13
+[14:40:27] Got:  sts ['13'] 80
+[14:40:27] Sent: 13
+[14:43:27] Got:  sts ['13'] 80
+[14:43:27] Sent: 13
+[14:45:22] Got:  save_player ['6868634', '0', '4', '1800', '5000', '34'] 80
+[14:45:22] Got:  save_agent ['6868634', '24', '0', '0', '142', '316', '0', '-1', '-1', '-1', '-1', '-1', '0', '43745', '38349', '911'] 80
+[14:45:22] Got:  save_inventory ['6779790', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0'] 80
+[14:45:22] Got:  save_inventory ['6868634', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0'] 80
+[14:45:22] Got:  save_player ['6779790', '4', '5', '292', '5000', '32'] 80
+[14:45:22] Got:  save_agent ['6779790', '35', '0', '0', '142', '316', '0', '589', '-1', '-1', '-1', '520', '100', '43784', '38706', '825'] 80
+[14:46:28] Got:  sts ['13'] 80
+[14:46:28] Sent: 13
+[14:49:28] Got:  sts ['13'] 80
+[14:49:28] Sent: 13
+[14:51:34] Got:  save_player ['6868634', '4', '5', '743', '5000', '41'] 80
+[14:51:34] Got:  save_agent ['6868634', '23', '0', '0', '142', '316', '0', '-1', '-1', '-1', '-1', '520', '100', '49886', '29051', '492'] 80
+[14:51:34] Got:  save_inventory ['6868634', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0'] 80
+[14:51:34] Got:  save_player ['6779790', '4', '5', '292', '5000', '39'] 80
+[14:51:34] Got:  save_agent ['6779790', '25', '0', '0', '142', '316', '0', '589', '-1', '-1', '-1', '520', '97', '43784', '38706', '825'] 80
+[14:51:34] Got:  save_inventory ['6779790', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0'] 80
+[14:51:58] Got:  update_settings [] 80
+[14:52:28] Got:  sts ['13'] 80
+[14:52:28] Sent: 13
+[14:54:09] Got:  load_player ['6868634', 'Herakles_Svang', '0'] 80
+[14:54:14] Got:  load_player ['6868634', 'Herakles_Svang', '0'] 80
+[14:54:15] Got:  load_player ['6868634', 'Herakles_Svang', '0'] 80
+[14:54:21] Got:  load_gear ['6868634'] 80
+[14:55:28] Got:  sts ['13'] 80
+[14:55:28] Sent: 13
+[14:58:28] Got:  sts ['13'] 80
+[14:58:28] Sent: 13
+[14:59:50] Got:  save_player ['6868634', '4', '5', '743', '5000', '46'] 80
+[14:59:50] Got:  save_inventory ['6868634', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0'] 80
+[14:59:50] Got:  save_agent ['6868634', '25', '0', '0', '142', '316', '0', '-1', '-1', '-1', '-1', '520', '100', '44884', '31678', '599'] 80
+[15:00:00] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[15:00:05] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[15:00:08] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[15:00:08] Got:  load_admin ['6868634'] 80
+[15:00:08] !! Kayitsiz admin girisi. Unique_ID: 6868634
+[15:00:08] Got:  load_admin ['6868634'] 80
+[15:00:08] !! Kayitsiz admin girisi. Unique_ID: 6868634
+[15:00:11] Got:  load_gear ['6868634'] 80
+[15:01:28] Got:  sts ['13'] 80
+[15:01:28] Sent: 13
+[15:02:49] Got:  update_settings [] 80
+[15:03:03] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[15:03:08] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[15:03:11] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[15:03:11] Got:  load_admin ['6868634'] 80
+[15:03:11] !! Kayitsiz admin girisi. Unique_ID: 6868634
+[15:03:11] Got:  load_admin ['6868634'] 80
+[15:03:11] !! Kayitsiz admin girisi. Unique_ID: 6868634
+[15:03:14] Got:  load_gear ['6868634'] 80
+[15:03:27] Got:  message_sent ['5', '0', '6868634', '/guide', '4284662527'] 80
+[15:04:28] Got:  sts ['13'] 80
+[15:04:28] Sent: 13
+[15:05:56] Got:  update_settings [] 80
+[15:06:32] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[15:06:37] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[15:06:39] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[15:06:40] Got:  load_admin ['6868634'] 80
+[15:06:40] !! Kayitsiz admin girisi. Unique_ID: 6868634
+[15:06:40] Got:  load_admin ['6868634'] 80
+[15:06:40] !! Kayitsiz admin girisi. Unique_ID: 6868634
+[15:06:42] Got:  load_gear ['6868634'] 80
+[15:07:12] Got:  save_agent ['6868634', '35', '0', '0', '142', '316', '0', '-1', '-1', '-1', '-1', '-1', '0', '45464', '31370', '597'] 80
+[15:07:28] Got:  sts ['13'] 80
+[15:07:28] Sent: 13
+[15:08:28] Got:  load_gear ['6868634'] 80
+[15:08:43] Got:  message_sent ['8', '0', '6868634', '/yard%C4%B1m', '4284662527'] 80
+[15:08:58] Got:  message_sent ['8', '0', '6868634', '/ordu', '4284662527'] 80
+[15:10:28] Got:  sts ['13'] 80
+[15:10:28] Sent: 13
+[15:13:28] Got:  sts ['13'] 80
+[15:13:28] Sent: 13
+[15:13:33] Got:  update_settings [] 80
+[15:13:47] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[15:13:52] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[15:13:54] Got:  load_player ['6868634', 'Herakles_Svang', '1'] 80
+[15:13:54] Got:  load_admin ['6868634'] 80
+[15:13:54] !! Kayitsiz admin girisi. Unique_ID: 6868634
+[15:13:54] Got:  load_admin ['6868634'] 80
+[15:13:54] !! Kayitsiz admin girisi. Unique_ID: 6868634
+[15:13:57] Got:  load_gear ['6868634'] 80
+[15:16:28] Got:  sts ['13'] 80
+[15:16:28] Sent: 13
+[15:16:41] Got:  save_inventory ['6868634', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0'] 80
+[15:16:41] Got:  save_agent ['6868634', '30', '0', '0', '142', '316', '0', '-1', '-1', '-1', '-1', '-1', '0', '46821', '30171', '568'] 80
+[15:16:42] Got:  save_player ['6868634', '4', '5', '743', '5000', '49'] 80
+[15:18:20] Got:  message_sent ['2', '0', '6868634', '%20', '4284662527'] 80
+[15:19:28] Got:  sts ['13'] 80
+[15:19:28] Sent: 13
+[15:20:28] Got:  check_door_key ['6868634', '3333', '0'] 80
+[15:21:23] Got:  save_player ['6868634', '4', '5', '743', '5000', '54'] 80
+[15:21:23] Got:  save_inventory ['6868634', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0'] 80
+[15:21:23] Got:  save_agent ['6868634', '25', '0', '0', '142', '316', '0', '-1', '-1', '-1', '-1', '-1', '0', '47332', '28577', '461'] 80
+[15:22:29] Got:  sts ['13'] 80
+[15:22:29] Sent: 13
+[15:25:29] Got:  sts ['13'] 80
+[15:25:29] Sent: 13
+[15:28:29] Got:  sts ['13'] 80
+[15:28:29] Sent: Failed to register hunger
+[15:31:29] Got:  sts ['13'] 80
+[15:31:29] Sent: Failed to register hunger
+[15:34:29] Got:  sts ['13'] 80
+[15:34:29] Sent: Failed to register hunger
+[15:37:29] Got:  sts ['13'] 80
+[15:37:29] Sent: 13
+[15:40:29] Got:  sts ['13'] 80
+[15:40:29] Sent: Failed to register hunger
+[15:43:29] Got:  sts ['13'] 80
+[15:43:29] Sent: Failed to register hunger
+[15:46:29] Got:  sts ['13'] 80
+[15:46:29] Sent: 13
+[15:49:29] Got:  sts ['13'] 80
+[15:49:29] Sent: Failed to register hunger
+[15:52:29] Got:  sts ['13'] 80
+[15:52:29] Sent: Failed to register hunger
+[15:55:29] Got:  sts ['13'] 80
+[15:55:29] Sent: Failed to register hunger
+[15:58:29] Got:  sts ['13'] 80
+[15:58:29] Sent: 13
+[16:01:29] Got:  sts ['13'] 80
+[16:01:29] Sent: Failed to register hunger
+[16:04:29] Got:  sts ['13'] 80
+[16:04:29] Sent: Failed to register hunger
+[16:07:29] Got:  sts ['13'] 80
+[16:07:29] Sent: Failed to register hunger
+[16:10:29] Got:  sts ['13'] 80
+[16:10:29] Sent: 13
+[16:13:29] Got:  sts ['13'] 80
+[16:13:29] Sent: Failed to register hunger
+[16:16:29] Got:  sts ['13'] 80
+[16:16:29] Sent: Failed to register hunger
+[16:19:29] Got:  sts ['13'] 80
+[16:19:29] Sent: Failed to register hunger
+[16:22:29] Got:  sts ['13'] 80
+[16:22:29] Sent: 13
+[16:25:29] Got:  sts ['13'] 80
+[16:25:29] Sent: Failed to register hunger
+[16:28:29] Got:  sts ['13'] 80
+[16:28:29] Sent: Failed to register hunger
